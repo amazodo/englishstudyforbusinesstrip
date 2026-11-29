@@ -41,7 +41,7 @@ export default function CardPage() {
   return (
     <div className="space-y-4">
       <Link href="/browse/" className="inline-flex min-h-11 items-center gap-1 text-sm text-muted-foreground">
-        <ChevronLeft className="size-4" aria-hidden /> 목록
+        <ChevronLeft className="size-4" aria-hidden /> 단어장
       </Link>
       <Suspense fallback={<div className="h-64 animate-pulse rounded-2xl bg-muted" />}>
         <CardDetail />

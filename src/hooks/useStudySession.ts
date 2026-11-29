@@ -73,6 +73,7 @@ export function useStudySession() {
     grade,
     start,
     startWith,
+    stop: () => setPhase("ready"),
     counts,
     available: { reviews: daily.reviews.length, news: daily.news.length },
   };

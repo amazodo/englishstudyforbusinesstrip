@@ -29,7 +29,7 @@ ISO 26262 현장 점검과 독일 출장을 위한 영어 단어·문장 암기 
 
 ```
 src/content/
-  terms/a1.json …      # 용어 (카테고리별 파일: a1~a12 점검, b1~b6 출장)
+  terms/a1.json …      # 용어 (카테고리별 파일: a1~a14 점검, b1~b7 출장)
   sentences/s1.json …  # 문장 (시나리오별 파일: s1~s8 점검, t1~t7 출장)
   confusables.json     # 헷갈리는 쌍
   index.ts             # ← 새 파일을 만들면 여기에 import 추가 (배열 순서 = 학습 순서)
@@ -51,6 +51,8 @@ src/content/
 | `src/lib/textMatch.ts` | 입력 채점 (대소문자·문장부호 무시, 단어 단위 LCS 비교) |
 | `src/hooks/useSpeechRecognition.ts` | 말하기 연습용 음성 인식 (en-US, 인터넷 필요) |
 | `src/lib/mistakes.ts` | 오답 노트 (틀린 횟수 순) |
+| `src/lib/vocab.ts`, `src/store/useVocabUiStore.ts` | 단어장 필터 (학습 상태·카테고리·검색), 화면 상태 유지 |
+| `scripts/generate-sw.mjs` | 빌드 결과 전체를 사전 캐시하는 Service Worker 생성 |
 
 ## 화면
 
@@ -59,8 +61,7 @@ src/content/
 | `/` | D-Day, 오늘 학습, 치트시트·오답 노트 바로가기, 숙지 현황 |
 | `/study/` | 플래시카드 간격 반복 학습 |
 | `/quiz/` | 객관식 / 빈칸 채우기 / 받아쓰기 / 말하기 |
-| `/browse/`, `/card/?id=…` | 목록·검색, 카드 상세 |
+| `/browse/`, `/card/?id=…` | 단어장 (가리기 테스트·카테고리·상태 필터·목록 학습), 카드 상세 |
 | `/cheatsheet/` | 상황별 핵심 문장 (현장 참조용) |
 | `/mistakes/` | 오답 노트 + 집중 학습 |
 | `/settings/` | 학습량, 발음 속도, 테마, 초기화 |
-| `scripts/generate-sw.mjs` | 빌드 결과 전체를 사전 캐시하는 Service Worker 생성 |

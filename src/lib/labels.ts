@@ -27,12 +27,14 @@ export const CATEGORY_LABELS: Record<TermCategory, string> = {
   A11: "SOTIF",
   A12: "질문·답변·반박·설득",
   A13: "비즈니스·회의 일반",
+  A14: "숙어·관용표현 (점검·비즈니스)",
   B1: "공항·입국",
   B2: "교통",
   B3: "호텔",
   B4: "식당·비즈니스 디너",
   B5: "일상·긴급",
   B6: "독일 출장 팁",
+  B7: "출장 숙어·생활 표현",
 };
 
 export const SCENARIO_LABELS: Record<ScenarioCode, string> = {

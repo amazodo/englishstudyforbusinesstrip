@@ -12,7 +12,7 @@ const CONTENT_DIR = join(import.meta.dirname, "..", "src", "content");
 const MAX_SUPPORT_RATIO = 0.2;
 const PERCENT = 100;
 // 의사소통 카테고리는 기술 콘텐츠 비중 계산에서 제외
-const COMMUNICATION_CATEGORIES = new Set(["A9", "A12", "A13"]);
+const COMMUNICATION_CATEGORIES = new Set(["A9", "A12", "A13", "A14"]);
 
 /** 폴더 안의 모든 JSON 배열을 합쳐서 읽기 */
 function readDir(dir: string): unknown[] {
@@ -52,6 +52,11 @@ const confusables = confusableListSchema.parse(
 const allIds = [...terms, ...sentences, ...confusables].map((x) => x.id);
 const duplicates = findDuplicates(allIds);
 if (duplicates.length > 0) fail(`중복 ID: ${duplicates.join(", ")}`);
+
+// 같은 표현이 두 카테고리에 들어가지 않도록 용어 텍스트 중복 검사 (대소문자·괄호 내용 무시)
+const normalizeTerm = (t: string) => t.toLowerCase().replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
+const duplicateTerms = findDuplicates(terms.map((t) => normalizeTerm(t.term)));
+if (duplicateTerms.length > 0) fail(`중복 용어: ${duplicateTerms.join(", ")}`);
 
 const idSet = new Set(allIds);
 const brokenRefs = [

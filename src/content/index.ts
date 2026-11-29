@@ -28,6 +28,8 @@ import termsA12 from "./terms/a12.json";
 import termsA12b from "./terms/a12b.json";
 import termsA12c from "./terms/a12c.json";
 import termsA13 from "./terms/a13.json";
+import termsA14 from "./terms/a14.json";
+import termsA14b from "./terms/a14b.json";
 import termsA2 from "./terms/a2.json";
 import termsA3 from "./terms/a3.json";
 import termsA4 from "./terms/a4.json";
@@ -42,11 +44,16 @@ import termsB3 from "./terms/b3.json";
 import termsB4 from "./terms/b4.json";
 import termsB5 from "./terms/b5.json";
 import termsB6 from "./terms/b6.json";
+import termsB7 from "./terms/b7.json";
 
 // 로드맵 순서: D-14~D-11 → D-10~D-7 → D-6~D-4 (PRD 3.5)
+// v1.3 숙어(A14·B7)는 방문 직전에 추가되어 아직 학습하지 않은 카드 중 먼저 나오도록 앞쪽에 배치
 export const allTerms = termListSchema.parse([
   ...termsA1,
   ...termsA12,
+  ...termsA14,
+  ...termsA14b,
+  ...termsB7,
   ...termsA9,
   ...termsA2,
   ...termsA3,

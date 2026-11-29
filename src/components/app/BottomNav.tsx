@@ -3,14 +3,14 @@
 // 하단 고정 내비게이션 (한 손 엄지 조작 기준)
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, ClipboardCheck, House, List, Settings } from "lucide-react";
+import { BookA, BookOpen, ClipboardCheck, House, Settings } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { href: "/", label: "홈", icon: House },
   { href: "/study/", label: "학습", icon: BookOpen },
   { href: "/quiz/", label: "테스트", icon: ClipboardCheck },
-  { href: "/browse/", label: "목록", icon: List },
+  { href: "/browse/", label: "단어장", icon: BookA },
   { href: "/settings/", label: "설정", icon: Settings },
 ] as const;
 

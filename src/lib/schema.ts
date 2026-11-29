@@ -5,8 +5,8 @@ import { z } from "zod";
 export const TRACKS = ["audit", "travel"] as const;
 export const DOMAINS = ["iso26262", "aspice", "sotif", "general"] as const;
 export const TERM_CATEGORIES = [
-  "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12", "A13",
-  "B1", "B2", "B3", "B4", "B5", "B6",
+  "A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12", "A13", "A14",
+  "B1", "B2", "B3", "B4", "B5", "B6", "B7",
 ] as const;
 export const SCENARIOS = [
   "S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8",
@@ -23,7 +23,7 @@ export const termSchema = z.object({
   term: text,
   abbreviation: text.optional(),
   fullForm: text.optional(),
-  ipa: text,
+  ipa: text.optional(), // 숙어는 발음 기호 대신 문장 강세(stressHint)만 제공
   stressHint: text,
   meaningKo: text,
   definitionEn: text,

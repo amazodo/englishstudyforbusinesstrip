@@ -12,7 +12,7 @@ function TermEnglishFront({ term }: { term: Term }) {
         <SpeakButton text={term.term} />
       </div>
       {term.fullForm && <p className="text-sm text-muted-foreground">({term.fullForm})</p>}
-      <p className="font-[Arial,'Segoe_UI',sans-serif] text-base text-muted-foreground">{term.ipa}</p>
+      {term.ipa && <p className="font-[Arial,'Segoe_UI',sans-serif] text-base text-muted-foreground">{term.ipa}</p>}
       <p className="text-sm font-medium text-primary">{term.stressHint}</p>
     </div>
   );

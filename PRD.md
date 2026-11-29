@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 문서 버전 | v1.2 |
+| 문서 버전 | v1.3 |
 | 작성일 | 2026-11-16 |
 | 목표 사용 시점 | 2026-11-30 전후 독일 협력사 방문 점검 (D-14) |
 | 사용자 | ISO 26262 기능안전 점검 담당자 1인 (본인) |
@@ -13,6 +13,7 @@
 |---|---|---|
 | v0.1 | 2026-11-16 | 초안 |
 | v1.0 | 2026-11-16 | 확인 사항 반영: 점검 유형 Audit + Assessment/Confirmation Review 둘 다, 시스템/HW/SW 전체, ASPICE·SOTIF 포함 (기술 콘텐츠의 20% 미만), 미국식 발음, 해외출장 회화 트랙 추가, 체크리스트 처리 방침 결정 |
+| v1.3 | 2026-11-29 | 숙어 110개 추가 (A14 점검·비즈니스 숙어 80, B7 출장 숙어 30) → 용어 460. 목록 화면을 단어장으로 개선 (가리기 셀프 테스트, 카테고리 칩, 학습 상태 필터, 펼쳐 보기, 목록 플래시카드 학습). 용어 중복 자동 검사 추가 |
 | v1.2 | 2026-11-16 | 표준 용어 50% 축소(157 → 78), 회의 표현(A9 +12), 질문·반박·설득(A12 +20), 비즈니스 일반(A13 신설 35), 출장 용어(+12)로 대체. 총 용어 350 유지 |
 | v1.1 | 2026-11-16 | 분량 확대: 용어 270 → **350** (A12 질문·답변·반박·설득 용어 80개 추가), 문장 210 → **250** (S8 반박·설득·협상 문장 40개 추가). 하루 학습량 조정 |
 
@@ -115,7 +116,7 @@
 
 ### 3.3 콘텐츠 구성
 
-#### A. 점검 트랙 용어 — 278개
+#### A. 점검 트랙 용어 — 358개
 > v1.2: 사용자가 표준 용어에 익숙하므로 **표준 용어(A2~A8, A10, A11)를 157개 → 78개로 50% 축소**하고, 줄어든 분량을 회의·협상·비즈니스 일반 표현으로 채운다. 표준 용어는 실무자가 헷갈리기 쉬운 것과 발음·영어 표현이 까다로운 것 위주로 남긴다.
 
 | 카테고리 | 예시 | 개수(목표) |
@@ -133,7 +134,8 @@
 | **A11. SOTIF** (보조) | triggering condition, functional insufficiency, unknown unsafe scenario, ODD | 6 |
 | A12. 질문·답변·반박·설득 | 질문: inquire, specify, substantiate / 답변: acknowledge, concede, confirm / 반박: dispute, contradict, insufficient, inconsistent / 설득: compelling, rationale, consequence, mandatory / 협상: compromise, interim measure, commitment | 100 |
 | **A13. 비즈니스·회의 일반** (신설) | reschedule, attendee, minutes, deliverable, milestone, lead time, prototype, defect, ramp-up, out of office | 35 |
-| **소계** | 표준 용어 78개 (전 버전 157개 대비 50%). ASPICE+SOTIF 14개 / 기술 용어 113개(A1~A8, A10, A11) = **약 12%** (A9·A12·A13은 의사소통 용어라 비중 계산에서 제외) | **278** |
+| **A14. 숙어·관용표현** (v1.3) | look into, come up with, take into account, in place, in line with, cut corners, fall through the cracks, paper trail, bear with me | 80 |
+| **소계** | 표준 용어 78개 (전 버전 157개 대비 50%). ASPICE+SOTIF 14개 / 기술 용어 113개(A1~A8, A10, A11) = **약 12%** (A9·A12·A13·A14는 의사소통 용어라 비중 계산에서 제외) | **358** |
 
 #### B. 점검 트랙 문장 — 약 150개, 점검 진행 순서대로
 | 상황(시나리오) | 예시 문장 | 개수 |
@@ -152,7 +154,7 @@
 #### C. 헷갈리는 쌍 (Confusables) — 약 20쌍
 예: Verification ↔ Validation, Audit ↔ Assessment, Fault ↔ Error ↔ Failure, Hazard ↔ Risk, Requirement ↔ Specification, Major ↔ Minor finding, ISO 26262 Assessment ↔ ASPICE Assessment, Safety Goal (26262) ↔ SOTIF 수용 기준(Acceptance Criteria)
 
-#### D. 출장 트랙 용어 — 72개
+#### D. 출장 트랙 용어 — 102개
 | 카테고리 | 예시 | 개수 |
 |---|---|---|
 | B1. 공항·입국 | boarding pass, carry-on, layover, customs, baggage claim | 12 |
@@ -161,6 +163,7 @@
 | B4. 식당·비즈니스 디너 | reservation for two, recommendation, still/sparkling water, check (bill), tip | 16 |
 | B5. 일상·긴급 | pharmacy, receipt, lost and found, exchange rate | 16 |
 | B6. 독일 출장 팁 | Danke(감사), Bitte, Prost(건배), Deutsche Bahn, Trinkgeld(팁 문화) | 6 |
+| **B7. 출장 숙어·생활 표현** (v1.3) | pick up, drop off, look forward to, take a rain check, It's up to you, hang on, keep in touch | 30 |
 
 #### E. 출장 트랙 문장 — 약 70개, 출장 동선 순서대로
 | 상황(시나리오) | 예시 문장 | 개수 |
@@ -176,9 +179,9 @@
 #### 전체 콘텐츠 규모
 | 구분 | 용어 | 문장 | 혼동 쌍 |
 |---|---|---|---|
-| 점검 트랙 | 278 | 180 | 20 |
-| 출장 트랙 | 72 | 70 | – |
-| **합계** | **350** | **250** | **20** |
+| 점검 트랙 | 358 | 180 | 20 |
+| 출장 트랙 | 102 | 70 | – |
+| **합계** | **460** | **250** | **20** |
 
 > 분량이 많으므로 모든 카드에 우선순위(1=필수, 2=중요, 3=참고)를 매긴다. **기본 학습 대기열에는 우선순위 1·2만** 넣고(약 80%), 우선순위 3은 목록·검색과 "추가 학습"에서만 다룬다.
 
@@ -218,7 +221,7 @@
 | F5 | 오프라인 지원 | PWA manifest + Service Worker, 콘텐츠·앱 전체 캐시 | P0 |
 | F6 | 진도 저장 | 기기 로컬 저장 (Zustand persist → localStorage) | P0 |
 | F7 | 객관식 테스트 | 영→한 / 한→영 4지선다, 오답 보기는 같은 카테고리에서 뽑음 | P0 |
-| F8 | 목록·검색 | 트랙/카테고리/시나리오별 목록, 영·한 통합 검색 | P0 |
+| F8 | 단어장 (v1.3) | 트랙/카테고리 칩/학습 상태 필터, 영·한 통합 검색, 탭하면 예문·연어·팁 펼침, 뜻·영어 가리기 셀프 테스트, 현재 목록을 플래시카드로 학습 | P0 |
 | F9 | 트랙 필터 | 전체 / 점검 / 출장 선택. 학습·테스트·목록에 공통 적용 | P0 |
 | F10 | 빈칸 채우기 테스트 (Cloze) | 예문에서 핵심 단어를 가리고 입력 또는 선택 | P1 |
 | F11 | 한→영 문장 말하기 연습 | 한국어 문장을 보고 소리 내어 말한 뒤 정답을 보고 자기채점. (선택) 음성 인식으로 비교 | P1 |
@@ -307,10 +310,10 @@ type Track = "audit" | "travel";
 /** 출처 표준 (출장 트랙은 general) */
 type Domain = "iso26262" | "aspice" | "sotif" | "general";
 
-/** 용어 카테고리: 점검 A1~A13, 출장 B1~B6 */
+/** 용어 카테고리: 점검 A1~A14, 출장 B1~B7 */
 type TermCategory =
-  | "A1" | "A2" | "A3" | "A4" | "A5" | "A6" | "A7" | "A8" | "A9" | "A10" | "A11" | "A12" | "A13"
-  | "B1" | "B2" | "B3" | "B4" | "B5" | "B6";
+  | "A1" | "A2" | "A3" | "A4" | "A5" | "A6" | "A7" | "A8" | "A9" | "A10" | "A11" | "A12" | "A13" | "A14"
+  | "B1" | "B2" | "B3" | "B4" | "B5" | "B6" | "B7";
 
 /** 문장 시나리오: 점검 S1~S8, 출장 T1~T7 */
 type ScenarioCode =
@@ -328,7 +331,7 @@ interface Term {
   term: string;             // "Controllability"
   abbreviation?: string;    // 약어 예: "ASIL"
   fullForm?: string;        // 약어 원문 예: "Automotive Safety Integrity Level"
-  ipa: string;              // 미국식 발음 기호
+  ipa?: string;             // 미국식 발음 기호 (숙어는 생략하고 stressHint만 제공)
   stressHint: string;       // 강세 표시 "con-TROL-la-BIL-i-ty"
   meaningKo: string;        // 한국어 뜻
   definitionEn: string;     // 쉬운 영어 정의 (1문장)
